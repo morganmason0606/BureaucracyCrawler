@@ -1,0 +1,57 @@
+/* Sidebar and form fill full height */
+.sidebar-editor {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.sidebar-editor form {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+#create-text, #edit-text {
+  height: 50%;
+  max-height: 50%;
+  min-height: 4em;
+  width: 100%;
+  resize: vertical;
+  box-sizing: border-box;
+}
+form#newNode {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+form#newNode label,
+form#newNode input,
+form#newNode textarea {
+  margin-bottom: 0.25rem;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: row;
+  width: 100vw;
+  height: 100vh;
+}
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+ 
+#app {
+  width: 100vw;
+  height: 100vh;
+}
+ 
+.docnode {
+  border: 1px solid #eee;
+  padding: 5px;
+  border-radius: 5px;
+  background: white;
+}
